@@ -1,0 +1,9 @@
+include README.md README_PYPI.md CHANGELOG.md CITATION.cff LICENSE NOTICE.md requirements-kaike.txt
+include RUN_LIA_*.bat
+recursive-include docs *.md *.json *.html
+recursive-include data *.csv
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include tests_optional *.py
+recursive-include benchmark *.csv *.json *.md *.pdf *.py *.txt
+global-exclude *.pyc

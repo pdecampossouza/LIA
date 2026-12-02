@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lughofer-interpretability-audit"
+version = "0.1.0"
+description = "Evidence-aware interpretability audits for fuzzy rule-based models"
+readme = "README_PYPI.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "NOTICE.md"]
+authors = [{name = "Paulo Vitor de Campos Souza"}]
+dependencies = []
+keywords = ["interpretability", "fuzzy systems", "neuro-fuzzy", "explainable AI", "evolving systems"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+bridges = ["interpretable-evolving-fuzzy-systems==0.3.0a2", "human-guided-evolving-fuzzy-systems==0.1.0a3"]
+external = ["interpretable-evolving-fuzzy-systems==0.3.0a2", "evolvingfuzzysystems==0.1.5"]
+benchmark = [
+    "interpretable-evolving-fuzzy-systems==0.3.0a2",
+    "evolvingfuzzysystems==0.1.5",
+    "numpy==1.26.4",
+    "scipy==1.14.1",
+    "pandas==2.2.3",
+    "scikit-learn==1.5.2",
+    "matplotlib==3.10.8",
+]
+
+[project.scripts]
+lia-kaike-benchmark = "lia.benchmarks.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/pdecampossouza/LIA"
+Repository = "https://github.com/pdecampossouza/LIA"
+Documentation = "https://pdecampossouza.github.io/LIA/"
+Issues = "https://github.com/pdecampossouza/LIA/issues"
+"Benchmark protocol" = "https://github.com/pdecampossouza/LIA/tree/v0.1.0/benchmark"
+
+[tool.setuptools.packages.find]
+include = ["lia", "lia.*"]

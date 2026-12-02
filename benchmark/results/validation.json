@@ -1,0 +1,15 @@
+{
+  "runs": 48,
+  "passed": 48,
+  "errors": 0,
+  "online_updates": 4680,
+  "captures": 144,
+  "prediction_checks": 6480,
+  "activation_checks": 85950,
+  "fuzzy_firing_checks": 44370,
+  "routing_compatibility_checks": 41580,
+  "normalized_weight_checks": 44370,
+  "score_vector_checks": 810,
+  "cohorts_normalized": 6,
+  "note": "PASS indicates successful integration and probe fidelity. Each criterion has its own evidence status."
+}

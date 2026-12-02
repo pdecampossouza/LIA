@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use LIA, please cite this software and the original source for each criterion you report."
+type: software
+title: "LIA: Lughofer Interpretability Audit"
+version: 0.1.0
+license: GPL-3.0-only
+repository-code: "https://github.com/pdecampossouza/LIA"
+url: "https://pdecampossouza.github.io/LIA/"
+authors:
+  - family-names: "de Campos Souza"
+    given-names: "Paulo Vitor"
+keywords:
+  - fuzzy systems
+  - interpretability
+  - rule auditing
+  - reproducibility

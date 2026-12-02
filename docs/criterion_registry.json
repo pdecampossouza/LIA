@@ -1,0 +1,424 @@
+[
+  {
+    "id": "structure.rules",
+    "title": "Rule count",
+    "profiles": [
+      "gacto_2011"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Q1",
+    "implementation": "direct_count",
+    "requirements": "Rule IDs",
+    "recommendation": "Evaluate pruning/merging without sacrificing performance.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "structure.conditions",
+    "title": "Mean encoded rule length",
+    "profiles": [
+      "gacto_2011",
+      "lughofer_2013"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021; Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Q1; Sec.3.2.2",
+    "implementation": "direct_count",
+    "requirements": "Antecedent terms",
+    "recommendation": "Inspect relevance and actual removable conditions.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "structure.features",
+    "title": "Encoded feature count",
+    "profiles": [
+      "gacto_2011"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Q2",
+    "implementation": "direct_count",
+    "requirements": "Feature IDs in terms",
+    "recommendation": "Investigate feature selection.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "structure.memberships",
+    "title": "Distinct fuzzy-set count",
+    "profiles": [
+      "gacto_2011"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Q2",
+    "implementation": "direct_count",
+    "requirements": "Actual shared MF identities",
+    "recommendation": "Expose MF identity; do not infer equality from proximity.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "partition.normalization",
+    "title": "Minimum bounded membership peak",
+    "profiles": [
+      "gacto_2011"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Q4",
+    "implementation": "LIA_operationalization",
+    "requirements": "Gaussian terms + bounded domain",
+    "recommendation": "Inspect off-domain centers or domain choice.",
+    "allowed_operator": ">="
+  },
+  {
+    "id": "partition.overlap",
+    "title": "Maximum fuzzy-set overlap",
+    "profiles": [
+      "gacto_2011",
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002; Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Eq10–11 per dimension; Q4; thesis C2",
+    "implementation": "equation_component",
+    "requirements": "Gaussian sets",
+    "recommendation": "Review redundant sets; shared sets are not duplicates.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "rules.overlap",
+    "title": "Maximum projected rule overlap",
+    "profiles": [
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Eq10–11; min aggregation; thesis C2",
+    "implementation": "explicit_aggregation_choice",
+    "requirements": "Full-dimensional diagonal Gaussians",
+    "recommendation": "Inspect worst pair, consequent compatibility and native operators.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "rules.center_cross",
+    "title": "Maximum center-cross similarity",
+    "profiles": [
+      "lughofer_2013"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Eq8–9 diagonal or SPD full covariance",
+    "implementation": "equation_specialization",
+    "requirements": "Full-dimensional Gaussian centers and covariance",
+    "recommendation": "Inspect overlap with a spread-sensitive measure.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "rules.kernel",
+    "title": "Maximum normalized kernel similarity",
+    "profiles": [
+      "lughofer_2013"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Eq13 + min over dimensions",
+    "implementation": "explicit_aggregation_choice",
+    "requirements": "Gaussian parameters and fixed normalized range",
+    "recommendation": "Inspect center and spread discrepancies.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "rules.consistency",
+    "title": "Worst pair consistency",
+    "profiles": [
+      "gacto_2011",
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002; Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Eq31–32; Eq38/25/27–29; thesis C3; Q3",
+    "implementation": "documented_adaptation",
+    "requirements": "Gaussian geometry, true confidence or scalar/affine semantics; fixed target range for regression",
+    "recommendation": "Review conflicting rules; do not merge on geometry alone.",
+    "allowed_operator": ">="
+  },
+  {
+    "id": "rules.label_conflict",
+    "title": "Maximum projected overlap of conflicting labels",
+    "profiles": [
+      "gacto_2011",
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002; Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Def3 motivation; Q3; thesis C3",
+    "implementation": "LIA_operationalization",
+    "requirements": "Gaussian geometry + explicit crisp rule labels",
+    "recommendation": "Inspect high-overlap conflicting class rules; do not infer labels from raw coefficients.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "partition.completeness",
+    "title": "Projected epsilon-completeness",
+    "profiles": [
+      "gacto_2011",
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Def4 (Gaussian upper envelope); thesis C5; Q4",
+    "implementation": "analytic_specialization",
+    "requirements": "Fixed bounded Gaussian partitions",
+    "recommendation": "Review witness locations; inspect width or rule expansion.",
+    "allowed_operator": null
+  },
+  {
+    "id": "rules.coverage",
+    "title": "Empirical positive-firing coverage",
+    "profiles": [
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Sec5; thesis C4",
+    "implementation": "empirical_specialization",
+    "requirements": "Unnormalized firing matrix",
+    "recommendation": "Investigate uncovered samples and fallback behavior.",
+    "allowed_operator": null
+  },
+  {
+    "id": "rules.completeness",
+    "title": "Empirical significant firing",
+    "profiles": [
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Def4 rule-level; thesis C5",
+    "implementation": "empirical_specialization",
+    "requirements": "Unnormalized firing + epsilon",
+    "recommendation": "Inspect low-activation regions; no global certificate.",
+    "allowed_operator": null
+  },
+  {
+    "id": "rules.coactivation",
+    "title": "Mean simultaneous significant activations",
+    "profiles": [
+      "gacto_2011"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Q3",
+    "implementation": "LIA_operationalization",
+    "requirements": "Firing matrix + epsilon",
+    "recommendation": "Inspect overlapping active rules and output compatibility.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "rules.class_coverage",
+    "title": "Explicit consequent class coverage",
+    "profiles": [
+      "souza_2023"
+    ],
+    "source": "de Campos Souza (2023), doctoral thesis, JKU Linz",
+    "location": "C4 (output aspect)",
+    "implementation": "LIA_operationalization",
+    "requirements": "Explicit class vocabulary and class consequents",
+    "recommendation": "Check classes not represented; distinguish model output behavior.",
+    "allowed_operator": null
+  },
+  {
+    "id": "rules.feature_weights",
+    "title": "Declared antecedent weights",
+    "profiles": [
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002; de Campos Souza (2023), doctoral thesis, JKU Linz",
+    "location": "Sec6; thesis C6, Sec5.5",
+    "implementation": "descriptive_evidence",
+    "requirements": "Weights + semantic definition",
+    "recommendation": "Expose learned weights and validate predictive relevance separately.",
+    "allowed_operator": null
+  },
+  {
+    "id": "rules.relevance",
+    "title": "Mean native normalized firing",
+    "profiles": [
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Eq57; thesis C7",
+    "implementation": "equation_specialization",
+    "requirements": "Native normalized weights",
+    "recommendation": "Investigate utility and predictive contributions before pruning.",
+    "allowed_operator": null
+  },
+  {
+    "id": "rules.consequents",
+    "title": "Local consequent representation",
+    "profiles": [
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002; de Campos Souza (2023), doctoral thesis, JKU Linz",
+    "location": "Sec8; thesis C7",
+    "implementation": "descriptive_evidence",
+    "requirements": "Typed local outputs",
+    "recommendation": "Document coefficients, labels and uncertainty explicitly.",
+    "allowed_operator": null
+  },
+  {
+    "id": "rules.extraction_fidelity",
+    "title": "Extracted prediction fidelity",
+    "profiles": [
+      "gacto_2011",
+      "souza_2023"
+    ],
+    "source": "de Campos Souza (2023), doctoral thesis, JKU Linz; Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "C8, Sec5.4; Q3 transparency evidence",
+    "implementation": "LIA_operationalization",
+    "requirements": "Paired native/extracted predictions",
+    "recommendation": "Correct adapter mismatch; score and linguistic fidelity need further evidence.",
+    "allowed_operator": null
+  },
+  {
+    "id": "comparative.simplicity",
+    "title": "Simplicity with accuracy tolerance",
+    "profiles": [
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "de Campos Souza (2023), doctoral thesis, JKU Linz; Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Eq5.1 (parentheses clarified); Eq3 antecedent",
+    "implementation": "documented_adaptation",
+    "requirements": "Matched accuracy evidence and tolerance",
+    "recommendation": "Compare models on same observations and predefined loss tolerance.",
+    "allowed_operator": null
+  },
+  {
+    "id": "temporal.expansion",
+    "title": "Observed rule births",
+    "profiles": [
+      "lughofer_2013",
+      "souza_2023"
+    ],
+    "source": "de Campos Souza (2023), doctoral thesis, JKU Linz; Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "C9; Sec5.7; Sec9",
+    "implementation": "LIA_operationalization",
+    "requirements": "Chronological snapshots with persistent IDs",
+    "recommendation": "Record full birth/death/split/merge lineage and validate novelty.",
+    "allowed_operator": null
+  },
+  {
+    "id": "temporal.geometry_change",
+    "title": "Worst observed geometric change",
+    "profiles": [
+      "souza_2023"
+    ],
+    "source": "de Campos Souza (2023), doctoral thesis, JKU Linz",
+    "location": "Eq5.2–5.5",
+    "implementation": "equation_specialization",
+    "requirements": "Persistent IDs and Gaussian states",
+    "recommendation": "Review changed rules at the identified steps.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "temporal.weighted_change",
+    "title": "Worst observed weighted Gaussian change",
+    "profiles": [
+      "souza_2023"
+    ],
+    "source": "de Campos Souza (2023), doctoral thesis, JKU Linz",
+    "location": "Eq5.6–5.9, N=1 per dimension, Eq5.5",
+    "implementation": "documented_adaptation",
+    "requirements": "One Gaussian per feature, aligned weights and IDs",
+    "recommendation": "Inspect weight changes even when Gaussian centers do not move.",
+    "allowed_operator": "<="
+  },
+  {
+    "id": "temporal.affine_impact",
+    "title": "Cumulative local consequent slopes",
+    "profiles": [
+      "lughofer_2013"
+    ],
+    "source": "Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "Eq52; Sec6",
+    "implementation": "equation_specialization",
+    "requirements": "Contiguous persistent affine snapshots in fixed coordinates",
+    "recommendation": "Inspect local feature contributions; do not treat coefficients as causal effects.",
+    "allowed_operator": null
+  },
+  {
+    "id": "evidence.visual",
+    "title": "Visual evidence references",
+    "profiles": [
+      "souza_2023",
+      "lughofer_2013"
+    ],
+    "source": "de Campos Souza (2023), doctoral thesis, JKU Linz; Lughofer (2013), doi:10.1016/j.ins.2013.07.002",
+    "location": "C10; Sec5.8",
+    "implementation": "descriptive_evidence",
+    "requirements": "Visual artifact references",
+    "recommendation": "Generate membership, rules and temporal figures; test usability.",
+    "allowed_operator": null
+  },
+  {
+    "id": "evidence.external",
+    "title": "External knowledge-validation coverage",
+    "profiles": [
+      "souza_2023"
+    ],
+    "source": "de Campos Souza (2023), doctoral thesis, JKU Linz",
+    "location": "C11; Sec5.9",
+    "implementation": "LIA_operationalization",
+    "requirements": "Actual independent assessments",
+    "recommendation": "Request qualified experts/documents; record contradictions.",
+    "allowed_operator": null
+  },
+  {
+    "id": "leite.index",
+    "title": "Balanced-volume interpretability index",
+    "profiles": [
+      "leite_2024"
+    ],
+    "source": "Leite et al. (2024), doi:10.1109/FUZZ-IEEE60900.2024.10611937",
+    "location": "Eq1–13",
+    "implementation": "published_kernel",
+    "requirements": "Normalized volumes and explicit local counts",
+    "recommendation": "Compare only equivalent geometry/count conventions; inspect coverage too.",
+    "allowed_operator": null
+  },
+  {
+    "id": "partition.complementarity",
+    "title": "Partition complementarity",
+    "profiles": [
+      "gacto_2011"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Q4",
+    "implementation": "pending",
+    "requirements": "Declared linguistic partition semantics",
+    "recommendation": "Provide intended partition semantics and validated measure.",
+    "allowed_operator": null
+  },
+  {
+    "id": "rules.cointension",
+    "title": "Cointension with intended semantics",
+    "profiles": [
+      "gacto_2011"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Q3",
+    "implementation": "pending",
+    "requirements": "Independent intended semantic reference",
+    "recommendation": "Provide intended knowledge and a validated evaluation protocol.",
+    "allowed_operator": null
+  },
+  {
+    "id": "partition.relative",
+    "title": "Relative semantic partition measures",
+    "profiles": [
+      "gacto_2011"
+    ],
+    "source": "Gacto, Alcala & Herrera (2011), doi:10.1016/j.ins.2011.02.021",
+    "location": "Q4",
+    "implementation": "pending",
+    "requirements": "Specific metric and reference partition",
+    "recommendation": "Select a literature-defined reference measure.",
+    "allowed_operator": null
+  }
+]

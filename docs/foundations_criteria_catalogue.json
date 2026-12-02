@@ -1,0 +1,133 @@
+[
+  {
+    "id": "C1",
+    "title": "Simplicity",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "73; 157-159",
+    "equation_or_section": "5.1",
+    "required_evidence": "rule counts; matched predictive evaluation; parameters",
+    "architectural_mechanism_to_check": "pruning/merging mechanism",
+    "lia_interpretation_and_caveat": "Matched task, split, loss tolerance; no universal absolute rule cap",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C2",
+    "title": "Distinguishability",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "73-74; 160-162",
+    "equation_or_section": "2.34; 5.3-5.5",
+    "required_evidence": "membership parameters; same-domain pairwise overlap",
+    "architectural_mechanism_to_check": "redundancy detection/merge",
+    "lia_interpretation_and_caveat": "Geometric overlap is not native weighted rule overlap; inspect worst pair",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C3",
+    "title": "Consistency",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "74; 163-164",
+    "equation_or_section": "2.35",
+    "required_evidence": "premise and consequent similarities; confidence semantics",
+    "architectural_mechanism_to_check": "contradiction detection/resolution",
+    "lia_interpretation_and_caveat": "Separate within-snapshot pair conflicts from temporal change; equality convention explicit",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C4",
+    "title": "Coverage",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "74; 165-167",
+    "equation_or_section": "Section 5.2",
+    "required_evidence": "native unnormalized firing; support; class outputs",
+    "architectural_mechanism_to_check": "coverage preservation",
+    "lia_interpretation_and_caveat": "Separate structural support, empirical activation and class coverage; Gaussian support not significant firing",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C5",
+    "title": "Completeness",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "74; 165-167",
+    "equation_or_section": "5.10",
+    "required_evidence": "bounded domain and membership; native firing on reference data",
+    "architectural_mechanism_to_check": "epsilon-completeness monitoring and repair",
+    "lia_interpretation_and_caveat": "Projected vs joint rule coverage; empirical vs certified; thesis example epsilon=0.135",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C6",
+    "title": "Antecedent interpretation",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "74; 167-168; 172-174",
+    "equation_or_section": "5.4; Section 5.5",
+    "required_evidence": "native feature weights and membership parameters",
+    "architectural_mechanism_to_check": "feature selection/weight adaptation",
+    "lia_interpretation_and_caveat": "Separate learned weights from predictive importance; display truncation is not pruning",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C7",
+    "title": "Rule relevance and consequent interpretation",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "74; 174-175",
+    "equation_or_section": "Section 5.6",
+    "required_evidence": "firing strengths, contributions, consequent semantics",
+    "architectural_mechanism_to_check": "rule relevance pruning; linguistic consequent representation",
+    "lia_interpretation_and_caveat": "Raw coefficients are not probabilities; distinguish firing contribution vs predictive influence",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C8",
+    "title": "Fuzzy rule extraction",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "74; 168-172",
+    "equation_or_section": "Section 5.4",
+    "required_evidence": "rule representation, operators, labels, native prediction",
+    "architectural_mechanism_to_check": "faithful extraction",
+    "lia_interpretation_and_caveat": "Test score/prediction fidelity; faithful representation not proof of human comprehension",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C9",
+    "title": "Knowledge expansion",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "75; 176-177",
+    "equation_or_section": "5.2-5.5; Section 5.7",
+    "required_evidence": "ordered snapshots, stable rule IDs, events",
+    "architectural_mechanism_to_check": "rule birth/split/merge/change",
+    "lia_interpretation_and_caveat": "Observed net rule changes are not full event history; novelty vs redundancy",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C10",
+    "title": "Visual interpretability",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "75; 178-179",
+    "equation_or_section": "Section 5.8",
+    "required_evidence": "plots of memberships, weights, rules, temporal changes",
+    "architectural_mechanism_to_check": "visual representation",
+    "lia_interpretation_and_caveat": "Presence of plot is evidence of reporting, not usability or interpretability",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "C11",
+    "title": "External knowledge validation",
+    "source": "Souza 2023 doctoral thesis, Table 2.8 and corresponding sections",
+    "printed_pages": "75; 179-180",
+    "equation_or_section": "Section 5.9",
+    "required_evidence": "independent expert/document/prior-knowledge reference",
+    "architectural_mechanism_to_check": "rule validation workflow",
+    "lia_interpretation_and_caveat": "Simulated feedback or agreement is not independent domain validation",
+    "implementation_status": "catalogued; not yet implemented as a LIA audit criterion"
+  },
+  {
+    "id": "L2024.II",
+    "title": "Balanced-volume interpretability index",
+    "source": "Leite et al. 2024, DOI 10.1109/FUZZ-IEEE60900.2024.10611937",
+    "pdf_pages": "6-7",
+    "equation_or_section": "Eq. (1)-(10), (12)-(13)",
+    "required_evidence": "common normalized ambient dimension; granule volumes; explicit local feature and parameter counts",
+    "implementation_status": "implemented for explicit supplied volumes; rectangle, ball, ellipsoid and 2-sigma Gaussian surrogate helpers; formula unit tests; no model-specific adapter yet",
+    "lia_interpretation_and_caveat": "Index only; no universal PASS threshold; no human-comprehension guarantee; all-zero volumes and one partition flagged; joint coverage not inferred"
+  }
+]

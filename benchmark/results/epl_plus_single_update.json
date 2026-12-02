@@ -1,0 +1,17 @@
+{
+  "model": "ePL_plus",
+  "dataset": "clustered_stream",
+  "seed": 42,
+  "upstream": {
+    "step_before": 15,
+    "step_after": 15,
+    "training_prediction_delta": 0
+  },
+  "with_explicit_iefs_repair": {
+    "step_before": 15,
+    "step_after": 16,
+    "training_prediction_delta": 1
+  },
+  "upstream_deprecation_warnings": 14,
+  "source_sha256": "bf9dc8b0e7502b8ab433d413695768966ff6b70b7317bf3709e9b80175401ab4"
+}

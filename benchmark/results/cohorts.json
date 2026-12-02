@@ -1,0 +1,362 @@
+[
+  {
+    "cohort_id": "clustered_stream-regression-seed7-final-gaussian",
+    "denominator": 0.19166666666666665,
+    "rows": [
+      {
+        "model": "clustered_stream-regression-seed7-ePL",
+        "raw": 0.021446078431372546,
+        "relative": 0.1118925831202046,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed7-ePL_plus",
+        "raw": 0.18229166666666666,
+        "relative": 0.9510869565217391,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed7-eMG",
+        "raw": 0.06939041172630964,
+        "relative": 0.3620369307459633,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed7-eTS",
+        "raw": 0.19166666666666665,
+        "relative": 1.0,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed7-exTS",
+        "raw": 0.012999098415780336,
+        "relative": 0.06782138303885393,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      }
+    ],
+    "complete": true,
+    "signature": {
+      "domain": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "coordinate_system": "clustered_stream-regression-seed7: fixed warm-up normalized inputs",
+      "counting_convention": "LIA external local-state-v1: rule-specific stored numeric slots, including local adaptation matrices and statistics; exclude transient last-input activation caches and global configuration/shared state; not independent degrees of freedom or memory footprint",
+      "volume_convention": "Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate",
+      "ambient_dimension": 2,
+      "task": "regression"
+    },
+    "note": "JJ_rel = JJ / max(JJ). Depends on cohort membership; 1 means best raw index in this cohort, not perfect interpretability. Raw equation unchanged."
+  },
+  {
+    "cohort_id": "shuffled_real-regression-seed7-final-gaussian",
+    "denominator": 0.19166666666666665,
+    "rows": [
+      {
+        "model": "shuffled_real-regression-seed7-ePL",
+        "raw": 0.011437908496732027,
+        "relative": 0.0596760443307758,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed7-ePL_plus",
+        "raw": 0.18229166666666666,
+        "relative": 0.9510869565217391,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed7-eMG",
+        "raw": 0.02866837145858755,
+        "relative": 0.14957411195784812,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed7-eTS",
+        "raw": 0.19166666666666665,
+        "relative": 1.0,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed7-exTS",
+        "raw": 0.007468924880128463,
+        "relative": 0.03896830372240938,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      }
+    ],
+    "complete": true,
+    "signature": {
+      "domain": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "coordinate_system": "shuffled_real-regression-seed7: fixed warm-up normalized inputs",
+      "counting_convention": "LIA external local-state-v1: rule-specific stored numeric slots, including local adaptation matrices and statistics; exclude transient last-input activation caches and global configuration/shared state; not independent degrees of freedom or memory footprint",
+      "volume_convention": "Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate",
+      "ambient_dimension": 2,
+      "task": "regression"
+    },
+    "note": "JJ_rel = JJ / max(JJ). Depends on cohort membership; 1 means best raw index in this cohort, not perfect interpretability. Raw equation unchanged."
+  },
+  {
+    "cohort_id": "clustered_stream-regression-seed19-final-gaussian",
+    "denominator": 0.19166666666666665,
+    "rows": [
+      {
+        "model": "clustered_stream-regression-seed19-ePL",
+        "raw": 0.0196078431372549,
+        "relative": 0.10230179028132994,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed19-ePL_plus",
+        "raw": 0.18229166666666666,
+        "relative": 0.9510869565217391,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed19-eMG",
+        "raw": 0.0693903061933879,
+        "relative": 0.3620363801394152,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed19-eTS",
+        "raw": 0.19166666666666665,
+        "relative": 1.0,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed19-exTS",
+        "raw": 0.01685223355416884,
+        "relative": 0.08792469680435917,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      }
+    ],
+    "complete": true,
+    "signature": {
+      "domain": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "coordinate_system": "clustered_stream-regression-seed19: fixed warm-up normalized inputs",
+      "counting_convention": "LIA external local-state-v1: rule-specific stored numeric slots, including local adaptation matrices and statistics; exclude transient last-input activation caches and global configuration/shared state; not independent degrees of freedom or memory footprint",
+      "volume_convention": "Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate",
+      "ambient_dimension": 2,
+      "task": "regression"
+    },
+    "note": "JJ_rel = JJ / max(JJ). Depends on cohort membership; 1 means best raw index in this cohort, not perfect interpretability. Raw equation unchanged."
+  },
+  {
+    "cohort_id": "shuffled_real-regression-seed19-final-gaussian",
+    "denominator": 0.19166666666666665,
+    "rows": [
+      {
+        "model": "shuffled_real-regression-seed19-ePL",
+        "raw": 0.01138251910933865,
+        "relative": 0.05938705622263644,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed19-ePL_plus",
+        "raw": 0.18229166666666666,
+        "relative": 0.9510869565217391,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed19-eMG",
+        "raw": 0.03445029177264977,
+        "relative": 0.1797406527268684,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed19-eTS",
+        "raw": 0.19166666666666665,
+        "relative": 1.0,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed19-exTS",
+        "raw": 0.0959052172513943,
+        "relative": 0.5003750465290138,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      }
+    ],
+    "complete": true,
+    "signature": {
+      "domain": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "coordinate_system": "shuffled_real-regression-seed19: fixed warm-up normalized inputs",
+      "counting_convention": "LIA external local-state-v1: rule-specific stored numeric slots, including local adaptation matrices and statistics; exclude transient last-input activation caches and global configuration/shared state; not independent degrees of freedom or memory footprint",
+      "volume_convention": "Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate",
+      "ambient_dimension": 2,
+      "task": "regression"
+    },
+    "note": "JJ_rel = JJ / max(JJ). Depends on cohort membership; 1 means best raw index in this cohort, not perfect interpretability. Raw equation unchanged."
+  },
+  {
+    "cohort_id": "clustered_stream-regression-seed42-final-gaussian",
+    "denominator": 0.19166666666666665,
+    "rows": [
+      {
+        "model": "clustered_stream-regression-seed42-ePL",
+        "raw": 0.020761245674740483,
+        "relative": 0.10831954265081992,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed42-ePL_plus",
+        "raw": 0.18229166666666666,
+        "relative": 0.9510869565217391,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed42-eMG",
+        "raw": 0.06939040556970481,
+        "relative": 0.36203689862454685,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed42-eTS",
+        "raw": 0.19166666666666665,
+        "relative": 1.0,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "clustered_stream-regression-seed42-exTS",
+        "raw": 0.01687094624097932,
+        "relative": 0.08802232821380516,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      }
+    ],
+    "complete": true,
+    "signature": {
+      "domain": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "coordinate_system": "clustered_stream-regression-seed42: fixed warm-up normalized inputs",
+      "counting_convention": "LIA external local-state-v1: rule-specific stored numeric slots, including local adaptation matrices and statistics; exclude transient last-input activation caches and global configuration/shared state; not independent degrees of freedom or memory footprint",
+      "volume_convention": "Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate",
+      "ambient_dimension": 2,
+      "task": "regression"
+    },
+    "note": "JJ_rel = JJ / max(JJ). Depends on cohort membership; 1 means best raw index in this cohort, not perfect interpretability. Raw equation unchanged."
+  },
+  {
+    "cohort_id": "shuffled_real-regression-seed42-final-gaussian",
+    "denominator": 0.19166666666666665,
+    "rows": [
+      {
+        "model": "shuffled_real-regression-seed42-ePL",
+        "raw": 0.011423699914748509,
+        "relative": 0.05960191259868788,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed42-ePL_plus",
+        "raw": 0.18229166666666666,
+        "relative": 0.9510869565217391,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed42-eMG",
+        "raw": 0.03122188423159276,
+        "relative": 0.16289678729526658,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed42-eTS",
+        "raw": 0.19166666666666665,
+        "relative": 1.0,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      },
+      {
+        "model": "shuffled_real-regression-seed42-exTS",
+        "raw": 0.018970370478694494,
+        "relative": 0.09897584597579737,
+        "status": "MEASURED",
+        "reason": "Relative to declared cohort maximum"
+      }
+    ],
+    "complete": true,
+    "signature": {
+      "domain": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "coordinate_system": "shuffled_real-regression-seed42: fixed warm-up normalized inputs",
+      "counting_convention": "LIA external local-state-v1: rule-specific stored numeric slots, including local adaptation matrices and statistics; exclude transient last-input activation caches and global configuration/shared state; not independent degrees of freedom or memory footprint",
+      "volume_convention": "Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate",
+      "ambient_dimension": 2,
+      "task": "regression"
+    },
+    "note": "JJ_rel = JJ / max(JJ). Depends on cohort membership; 1 means best raw index in this cohort, not perfect interpretability. Raw equation unchanged."
+  }
+]

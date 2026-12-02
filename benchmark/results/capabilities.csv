@@ -1,0 +1,871 @@
+dataset,seed,model,step,name,state,evidence,action
+clustered_stream,7,ENFS_Uni0,120,rule_structure,AVAILABLE,3 snapshot-local rule IDs,
+clustered_stream,7,ENFS_Uni0,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,7,ENFS_Uni0,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,7,ENFS_Uni0,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,7,ENFS_Uni0,120,consequent_representation,AVAILABLE,raw_scores,
+clustered_stream,7,ENFS_Uni0,120,class_confidence,MISSING_EVIDENCE,Raw network scores do not establish class confidence,Provide real confidence or explicit class-label semantics; do not relabel raw scores.
+clustered_stream,7,ENFS_Uni0,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: stored_random_weights,
+clustered_stream,7,ENFS_Uni0,120,raw_activations,VERIFIED_ON_PROBES,135 native firing comparisons,
+clustered_stream,7,ENFS_Uni0,120,normalized_weights,VERIFIED_ON_PROBES,135 native aggregation weight comparisons,
+clustered_stream,7,ENFS_Uni0,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 8c138a398ddcd44185c9af6108e8a50fc0b38a571be46fbc296d8fda94967367,
+clustered_stream,7,ENFS_Uni0,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ENFS_Uni0 native layout,
+clustered_stream,7,ENFS_Uni0,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,7,ENFS_Uni0,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,7,ENFS_Uni0,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,7,ENFS_Uni0,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,7,ENFS_Uni0,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,7,ENFS_Uni0,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 3 rules,
+clustered_stream,7,ENFS_Uni0,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,7,ePL,120,rule_structure,AVAILABLE,16 snapshot-local rule IDs,
+clustered_stream,7,ePL,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,7,ePL,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,7,ePL,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,7,ePL,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,7,ePL,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,7,ePL,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,7,ePL,120,raw_activations,VERIFIED_ON_PROBES,720 native firing comparisons,
+clustered_stream,7,ePL,120,normalized_weights,VERIFIED_ON_PROBES,720 native aggregation weight comparisons,
+clustered_stream,7,ePL,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 db91f35cac57ef79de9fd456af4bbaedfcc423ddb8f583c8fb6506ec33685c49,
+clustered_stream,7,ePL,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL native layout,
+clustered_stream,7,ePL,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,7,ePL,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,7,ePL,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,7,ePL,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,7,ePL,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,7,ePL,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 16 rules,
+clustered_stream,7,ePL,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,7,ePL_plus,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,7,ePL_plus,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,7,ePL_plus,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,7,ePL_plus,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,7,ePL_plus,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,7,ePL_plus,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,7,ePL_plus,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,7,ePL_plus,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,7,ePL_plus,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,7,ePL_plus,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 db91f35cac57ef79de9fd456af4bbaedfcc423ddb8f583c8fb6506ec33685c49,
+clustered_stream,7,ePL_plus,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL_plus native layout,
+clustered_stream,7,ePL_plus,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,7,ePL_plus,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,7,ePL_plus,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,7,ePL_plus,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,7,ePL_plus,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,7,ePL_plus,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,7,ePL_plus,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,7,eMG,120,rule_structure,AVAILABLE,3 snapshot-local rule IDs,
+clustered_stream,7,eMG,120,antecedent_parameters,AVAILABLE,projected_gaussian,
+clustered_stream,7,eMG,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,7,eMG,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,7,eMG,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,7,eMG,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,7,eMG,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,7,eMG,120,raw_activations,VERIFIED_ON_PROBES,135 native firing comparisons,
+clustered_stream,7,eMG,120,normalized_weights,VERIFIED_ON_PROBES,135 native aggregation weight comparisons,
+clustered_stream,7,eMG,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 db91f35cac57ef79de9fd456af4bbaedfcc423ddb8f583c8fb6506ec33685c49,
+clustered_stream,7,eMG,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eMG native layout,
+clustered_stream,7,eMG,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,7,eMG,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,7,eMG,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,7,eMG,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,7,eMG,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,7,eMG,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 3 rules,
+clustered_stream,7,eMG,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,7,exTS,120,rule_structure,AVAILABLE,4 snapshot-local rule IDs,
+clustered_stream,7,exTS,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,7,exTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,7,exTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,7,exTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,7,exTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,7,exTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,7,exTS,120,raw_activations,VERIFIED_ON_PROBES,180 native firing comparisons,
+clustered_stream,7,exTS,120,normalized_weights,VERIFIED_ON_PROBES,180 native aggregation weight comparisons,
+clustered_stream,7,exTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 db91f35cac57ef79de9fd456af4bbaedfcc423ddb8f583c8fb6506ec33685c49,
+clustered_stream,7,exTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected exTS native layout,
+clustered_stream,7,exTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,7,exTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,7,exTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,7,exTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,7,exTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,7,exTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 4 rules,
+clustered_stream,7,exTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,7,eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,7,eTS,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,7,eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,7,eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,7,eTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,7,eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,7,eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,7,eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,7,eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,7,eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 db91f35cac57ef79de9fd456af4bbaedfcc423ddb8f583c8fb6506ec33685c49,
+clustered_stream,7,eTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eTS native layout,
+clustered_stream,7,eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,7,eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,7,eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,7,eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,7,eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,7,eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,7,eTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,7,Simpl_eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,7,Simpl_eTS,120,antecedent_parameters,AVAILABLE,cauchy,
+clustered_stream,7,Simpl_eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,7,Simpl_eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,7,Simpl_eTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,7,Simpl_eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,7,Simpl_eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,7,Simpl_eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,7,Simpl_eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,7,Simpl_eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 db91f35cac57ef79de9fd456af4bbaedfcc423ddb8f583c8fb6506ec33685c49,
+clustered_stream,7,Simpl_eTS,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+clustered_stream,7,Simpl_eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,7,Simpl_eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,7,Simpl_eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,7,Simpl_eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,7,Simpl_eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,7,Simpl_eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,7,Simpl_eTS,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Product Cauchy antecedents,Specify a finite Cauchy activation contour and validate a shared volume convention.
+clustered_stream,7,ePL_KRLS_DISCO,120,rule_structure,AVAILABLE,55 snapshot-local rule IDs,
+clustered_stream,7,ePL_KRLS_DISCO,120,antecedent_parameters,MISSING_EVIDENCE,Some rules lack encoded antecedents,"Expose each actual membership family, parameters and feature index."
+clustered_stream,7,ePL_KRLS_DISCO,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,7,ePL_KRLS_DISCO,120,native_antecedent_geometry,UNSUPPORTED_REPRESENTATION,auxiliary,Expose native routing region geometry or a separately labeled surrogate.
+clustered_stream,7,ePL_KRLS_DISCO,120,consequent_representation,UNSUPPORTED_REPRESENTATION,The prediction bridge evaluated the local KRLS function,"Extend the audit schema to expose the dictionary, kernel, coefficients and routing."
+clustered_stream,7,ePL_KRLS_DISCO,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,7,ePL_KRLS_DISCO,120,feature_weight_semantics,MISSING_EVIDENCE,Weight semantics not available,"Expose actual weights, operator and learned vs fixed provenance."
+clustered_stream,7,ePL_KRLS_DISCO,120,raw_activations,NOT_APPLICABLE,Winner routing by distance and correlation,
+clustered_stream,7,ePL_KRLS_DISCO,120,normalized_weights,NOT_APPLICABLE,Winner routing by distance and correlation,
+clustered_stream,7,ePL_KRLS_DISCO,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 db91f35cac57ef79de9fd456af4bbaedfcc423ddb8f583c8fb6506ec33685c49,
+clustered_stream,7,ePL_KRLS_DISCO,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+clustered_stream,7,ePL_KRLS_DISCO,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,7,ePL_KRLS_DISCO,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,7,ePL_KRLS_DISCO,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,7,ePL_KRLS_DISCO,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,7,ePL_KRLS_DISCO,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,7,ePL_KRLS_DISCO,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 55 rules,
+clustered_stream,7,ePL_KRLS_DISCO,120,native_routing_compatibility,VERIFIED_ON_PROBES,2475 native distance/correlation compatibility comparisons,
+clustered_stream,7,ePL_KRLS_DISCO,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Distance/correlation winner regions with KRLS consequents,Define the actual routed regions on a common domain and validate their volume calculation.
+shuffled_real,7,ENFS_Uni0,120,rule_structure,AVAILABLE,10 snapshot-local rule IDs,
+shuffled_real,7,ENFS_Uni0,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,7,ENFS_Uni0,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,7,ENFS_Uni0,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,7,ENFS_Uni0,120,consequent_representation,AVAILABLE,raw_scores,
+shuffled_real,7,ENFS_Uni0,120,class_confidence,MISSING_EVIDENCE,Raw network scores do not establish class confidence,Provide real confidence or explicit class-label semantics; do not relabel raw scores.
+shuffled_real,7,ENFS_Uni0,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: stored_random_weights,
+shuffled_real,7,ENFS_Uni0,120,raw_activations,VERIFIED_ON_PROBES,450 native firing comparisons,
+shuffled_real,7,ENFS_Uni0,120,normalized_weights,VERIFIED_ON_PROBES,450 native aggregation weight comparisons,
+shuffled_real,7,ENFS_Uni0,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 ef00e5bab3dfb39123eb869265dba1d8329bd896b7fccfd3a0e6f2755aaec63e,
+shuffled_real,7,ENFS_Uni0,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ENFS_Uni0 native layout,
+shuffled_real,7,ENFS_Uni0,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,7,ENFS_Uni0,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,7,ENFS_Uni0,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,7,ENFS_Uni0,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,7,ENFS_Uni0,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,7,ENFS_Uni0,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 10 rules,
+shuffled_real,7,ENFS_Uni0,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,7,ePL,120,rule_structure,AVAILABLE,114 snapshot-local rule IDs,
+shuffled_real,7,ePL,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,7,ePL,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,7,ePL,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,7,ePL,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,7,ePL,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,7,ePL,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,7,ePL,120,raw_activations,VERIFIED_ON_PROBES,5130 native firing comparisons,
+shuffled_real,7,ePL,120,normalized_weights,VERIFIED_ON_PROBES,5130 native aggregation weight comparisons,
+shuffled_real,7,ePL,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 83d474a9d7a8493e3edb906f2ad32d34d543ddd04ccf37087f7de1cb0a3572be,
+shuffled_real,7,ePL,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL native layout,
+shuffled_real,7,ePL,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,7,ePL,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,7,ePL,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,7,ePL,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,7,ePL,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,7,ePL,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 114 rules,
+shuffled_real,7,ePL,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,7,ePL_plus,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,7,ePL_plus,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,7,ePL_plus,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,7,ePL_plus,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,7,ePL_plus,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,7,ePL_plus,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,7,ePL_plus,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,7,ePL_plus,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,7,ePL_plus,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,7,ePL_plus,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 83d474a9d7a8493e3edb906f2ad32d34d543ddd04ccf37087f7de1cb0a3572be,
+shuffled_real,7,ePL_plus,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL_plus native layout,
+shuffled_real,7,ePL_plus,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,7,ePL_plus,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,7,ePL_plus,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,7,ePL_plus,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,7,ePL_plus,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,7,ePL_plus,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,7,ePL_plus,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,7,eMG,120,rule_structure,AVAILABLE,9 snapshot-local rule IDs,
+shuffled_real,7,eMG,120,antecedent_parameters,AVAILABLE,projected_gaussian,
+shuffled_real,7,eMG,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,7,eMG,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,7,eMG,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,7,eMG,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,7,eMG,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,7,eMG,120,raw_activations,VERIFIED_ON_PROBES,405 native firing comparisons,
+shuffled_real,7,eMG,120,normalized_weights,VERIFIED_ON_PROBES,405 native aggregation weight comparisons,
+shuffled_real,7,eMG,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 83d474a9d7a8493e3edb906f2ad32d34d543ddd04ccf37087f7de1cb0a3572be,
+shuffled_real,7,eMG,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eMG native layout,
+shuffled_real,7,eMG,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,7,eMG,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,7,eMG,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,7,eMG,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,7,eMG,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,7,eMG,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 9 rules,
+shuffled_real,7,eMG,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,7,exTS,120,rule_structure,AVAILABLE,4 snapshot-local rule IDs,
+shuffled_real,7,exTS,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,7,exTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,7,exTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,7,exTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,7,exTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,7,exTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,7,exTS,120,raw_activations,VERIFIED_ON_PROBES,180 native firing comparisons,
+shuffled_real,7,exTS,120,normalized_weights,VERIFIED_ON_PROBES,180 native aggregation weight comparisons,
+shuffled_real,7,exTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 83d474a9d7a8493e3edb906f2ad32d34d543ddd04ccf37087f7de1cb0a3572be,
+shuffled_real,7,exTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected exTS native layout,
+shuffled_real,7,exTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,7,exTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,7,exTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,7,exTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,7,exTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,7,exTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 4 rules,
+shuffled_real,7,exTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,7,eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,7,eTS,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,7,eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,7,eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,7,eTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,7,eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,7,eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,7,eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,7,eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,7,eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 83d474a9d7a8493e3edb906f2ad32d34d543ddd04ccf37087f7de1cb0a3572be,
+shuffled_real,7,eTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eTS native layout,
+shuffled_real,7,eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,7,eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,7,eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,7,eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,7,eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,7,eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,7,eTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,7,Simpl_eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,7,Simpl_eTS,120,antecedent_parameters,AVAILABLE,cauchy,
+shuffled_real,7,Simpl_eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,7,Simpl_eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,7,Simpl_eTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,7,Simpl_eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,7,Simpl_eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,7,Simpl_eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,7,Simpl_eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,7,Simpl_eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 83d474a9d7a8493e3edb906f2ad32d34d543ddd04ccf37087f7de1cb0a3572be,
+shuffled_real,7,Simpl_eTS,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+shuffled_real,7,Simpl_eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,7,Simpl_eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,7,Simpl_eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,7,Simpl_eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,7,Simpl_eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,7,Simpl_eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,7,Simpl_eTS,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Product Cauchy antecedents,Specify a finite Cauchy activation contour and validate a shared volume convention.
+shuffled_real,7,ePL_KRLS_DISCO,120,rule_structure,AVAILABLE,119 snapshot-local rule IDs,
+shuffled_real,7,ePL_KRLS_DISCO,120,antecedent_parameters,MISSING_EVIDENCE,Some rules lack encoded antecedents,"Expose each actual membership family, parameters and feature index."
+shuffled_real,7,ePL_KRLS_DISCO,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,7,ePL_KRLS_DISCO,120,native_antecedent_geometry,UNSUPPORTED_REPRESENTATION,auxiliary,Expose native routing region geometry or a separately labeled surrogate.
+shuffled_real,7,ePL_KRLS_DISCO,120,consequent_representation,UNSUPPORTED_REPRESENTATION,The prediction bridge evaluated the local KRLS function,"Extend the audit schema to expose the dictionary, kernel, coefficients and routing."
+shuffled_real,7,ePL_KRLS_DISCO,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,7,ePL_KRLS_DISCO,120,feature_weight_semantics,MISSING_EVIDENCE,Weight semantics not available,"Expose actual weights, operator and learned vs fixed provenance."
+shuffled_real,7,ePL_KRLS_DISCO,120,raw_activations,NOT_APPLICABLE,Winner routing by distance and correlation,
+shuffled_real,7,ePL_KRLS_DISCO,120,normalized_weights,NOT_APPLICABLE,Winner routing by distance and correlation,
+shuffled_real,7,ePL_KRLS_DISCO,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 83d474a9d7a8493e3edb906f2ad32d34d543ddd04ccf37087f7de1cb0a3572be,
+shuffled_real,7,ePL_KRLS_DISCO,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+shuffled_real,7,ePL_KRLS_DISCO,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,7,ePL_KRLS_DISCO,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,7,ePL_KRLS_DISCO,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,7,ePL_KRLS_DISCO,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,7,ePL_KRLS_DISCO,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,7,ePL_KRLS_DISCO,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 119 rules,
+shuffled_real,7,ePL_KRLS_DISCO,120,native_routing_compatibility,VERIFIED_ON_PROBES,5355 native distance/correlation compatibility comparisons,
+shuffled_real,7,ePL_KRLS_DISCO,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Distance/correlation winner regions with KRLS consequents,Define the actual routed regions on a common domain and validate their volume calculation.
+clustered_stream,19,ENFS_Uni0,120,rule_structure,AVAILABLE,3 snapshot-local rule IDs,
+clustered_stream,19,ENFS_Uni0,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,19,ENFS_Uni0,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,19,ENFS_Uni0,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,19,ENFS_Uni0,120,consequent_representation,AVAILABLE,raw_scores,
+clustered_stream,19,ENFS_Uni0,120,class_confidence,MISSING_EVIDENCE,Raw network scores do not establish class confidence,Provide real confidence or explicit class-label semantics; do not relabel raw scores.
+clustered_stream,19,ENFS_Uni0,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: stored_random_weights,
+clustered_stream,19,ENFS_Uni0,120,raw_activations,VERIFIED_ON_PROBES,135 native firing comparisons,
+clustered_stream,19,ENFS_Uni0,120,normalized_weights,VERIFIED_ON_PROBES,135 native aggregation weight comparisons,
+clustered_stream,19,ENFS_Uni0,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 f30bdff5de0d4255ded50aa16fd410749f41e52f5a2efbcd78f148670217f7a6,
+clustered_stream,19,ENFS_Uni0,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ENFS_Uni0 native layout,
+clustered_stream,19,ENFS_Uni0,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,19,ENFS_Uni0,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,19,ENFS_Uni0,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,19,ENFS_Uni0,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,19,ENFS_Uni0,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,19,ENFS_Uni0,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 3 rules,
+clustered_stream,19,ENFS_Uni0,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,19,ePL,120,rule_structure,AVAILABLE,19 snapshot-local rule IDs,
+clustered_stream,19,ePL,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,19,ePL,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,19,ePL,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,19,ePL,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,19,ePL,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,19,ePL,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,19,ePL,120,raw_activations,VERIFIED_ON_PROBES,855 native firing comparisons,
+clustered_stream,19,ePL,120,normalized_weights,VERIFIED_ON_PROBES,855 native aggregation weight comparisons,
+clustered_stream,19,ePL,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 5d269d55dc5e947945f31a21b5f1b9f8097ae00427820f4eb234a1b2cef91bd6,
+clustered_stream,19,ePL,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL native layout,
+clustered_stream,19,ePL,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,19,ePL,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,19,ePL,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,19,ePL,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,19,ePL,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,19,ePL,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 19 rules,
+clustered_stream,19,ePL,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,19,ePL_plus,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,19,ePL_plus,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,19,ePL_plus,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,19,ePL_plus,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,19,ePL_plus,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,19,ePL_plus,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,19,ePL_plus,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,19,ePL_plus,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,19,ePL_plus,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,19,ePL_plus,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 5d269d55dc5e947945f31a21b5f1b9f8097ae00427820f4eb234a1b2cef91bd6,
+clustered_stream,19,ePL_plus,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL_plus native layout,
+clustered_stream,19,ePL_plus,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,19,ePL_plus,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,19,ePL_plus,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,19,ePL_plus,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,19,ePL_plus,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,19,ePL_plus,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,19,ePL_plus,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,19,eMG,120,rule_structure,AVAILABLE,3 snapshot-local rule IDs,
+clustered_stream,19,eMG,120,antecedent_parameters,AVAILABLE,projected_gaussian,
+clustered_stream,19,eMG,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,19,eMG,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,19,eMG,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,19,eMG,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,19,eMG,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,19,eMG,120,raw_activations,VERIFIED_ON_PROBES,135 native firing comparisons,
+clustered_stream,19,eMG,120,normalized_weights,VERIFIED_ON_PROBES,135 native aggregation weight comparisons,
+clustered_stream,19,eMG,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 5d269d55dc5e947945f31a21b5f1b9f8097ae00427820f4eb234a1b2cef91bd6,
+clustered_stream,19,eMG,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eMG native layout,
+clustered_stream,19,eMG,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,19,eMG,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,19,eMG,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,19,eMG,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,19,eMG,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,19,eMG,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 3 rules,
+clustered_stream,19,eMG,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,19,exTS,120,rule_structure,AVAILABLE,4 snapshot-local rule IDs,
+clustered_stream,19,exTS,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,19,exTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,19,exTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,19,exTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,19,exTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,19,exTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,19,exTS,120,raw_activations,VERIFIED_ON_PROBES,180 native firing comparisons,
+clustered_stream,19,exTS,120,normalized_weights,VERIFIED_ON_PROBES,180 native aggregation weight comparisons,
+clustered_stream,19,exTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 5d269d55dc5e947945f31a21b5f1b9f8097ae00427820f4eb234a1b2cef91bd6,
+clustered_stream,19,exTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected exTS native layout,
+clustered_stream,19,exTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,19,exTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,19,exTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,19,exTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,19,exTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,19,exTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 4 rules,
+clustered_stream,19,exTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,19,eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,19,eTS,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,19,eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,19,eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,19,eTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,19,eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,19,eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,19,eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,19,eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,19,eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 5d269d55dc5e947945f31a21b5f1b9f8097ae00427820f4eb234a1b2cef91bd6,
+clustered_stream,19,eTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eTS native layout,
+clustered_stream,19,eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,19,eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,19,eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,19,eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,19,eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,19,eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,19,eTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,19,Simpl_eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,19,Simpl_eTS,120,antecedent_parameters,AVAILABLE,cauchy,
+clustered_stream,19,Simpl_eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,19,Simpl_eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,19,Simpl_eTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,19,Simpl_eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,19,Simpl_eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,19,Simpl_eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,19,Simpl_eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,19,Simpl_eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 5d269d55dc5e947945f31a21b5f1b9f8097ae00427820f4eb234a1b2cef91bd6,
+clustered_stream,19,Simpl_eTS,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+clustered_stream,19,Simpl_eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,19,Simpl_eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,19,Simpl_eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,19,Simpl_eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,19,Simpl_eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,19,Simpl_eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,19,Simpl_eTS,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Product Cauchy antecedents,Specify a finite Cauchy activation contour and validate a shared volume convention.
+clustered_stream,19,ePL_KRLS_DISCO,120,rule_structure,AVAILABLE,70 snapshot-local rule IDs,
+clustered_stream,19,ePL_KRLS_DISCO,120,antecedent_parameters,MISSING_EVIDENCE,Some rules lack encoded antecedents,"Expose each actual membership family, parameters and feature index."
+clustered_stream,19,ePL_KRLS_DISCO,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,19,ePL_KRLS_DISCO,120,native_antecedent_geometry,UNSUPPORTED_REPRESENTATION,auxiliary,Expose native routing region geometry or a separately labeled surrogate.
+clustered_stream,19,ePL_KRLS_DISCO,120,consequent_representation,UNSUPPORTED_REPRESENTATION,The prediction bridge evaluated the local KRLS function,"Extend the audit schema to expose the dictionary, kernel, coefficients and routing."
+clustered_stream,19,ePL_KRLS_DISCO,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,19,ePL_KRLS_DISCO,120,feature_weight_semantics,MISSING_EVIDENCE,Weight semantics not available,"Expose actual weights, operator and learned vs fixed provenance."
+clustered_stream,19,ePL_KRLS_DISCO,120,raw_activations,NOT_APPLICABLE,Winner routing by distance and correlation,
+clustered_stream,19,ePL_KRLS_DISCO,120,normalized_weights,NOT_APPLICABLE,Winner routing by distance and correlation,
+clustered_stream,19,ePL_KRLS_DISCO,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 5d269d55dc5e947945f31a21b5f1b9f8097ae00427820f4eb234a1b2cef91bd6,
+clustered_stream,19,ePL_KRLS_DISCO,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+clustered_stream,19,ePL_KRLS_DISCO,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,19,ePL_KRLS_DISCO,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,19,ePL_KRLS_DISCO,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,19,ePL_KRLS_DISCO,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,19,ePL_KRLS_DISCO,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,19,ePL_KRLS_DISCO,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 70 rules,
+clustered_stream,19,ePL_KRLS_DISCO,120,native_routing_compatibility,VERIFIED_ON_PROBES,3150 native distance/correlation compatibility comparisons,
+clustered_stream,19,ePL_KRLS_DISCO,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Distance/correlation winner regions with KRLS consequents,Define the actual routed regions on a common domain and validate their volume calculation.
+shuffled_real,19,ENFS_Uni0,120,rule_structure,AVAILABLE,10 snapshot-local rule IDs,
+shuffled_real,19,ENFS_Uni0,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,19,ENFS_Uni0,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,19,ENFS_Uni0,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,19,ENFS_Uni0,120,consequent_representation,AVAILABLE,raw_scores,
+shuffled_real,19,ENFS_Uni0,120,class_confidence,MISSING_EVIDENCE,Raw network scores do not establish class confidence,Provide real confidence or explicit class-label semantics; do not relabel raw scores.
+shuffled_real,19,ENFS_Uni0,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: stored_random_weights,
+shuffled_real,19,ENFS_Uni0,120,raw_activations,VERIFIED_ON_PROBES,450 native firing comparisons,
+shuffled_real,19,ENFS_Uni0,120,normalized_weights,VERIFIED_ON_PROBES,450 native aggregation weight comparisons,
+shuffled_real,19,ENFS_Uni0,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 861e879bf0a2e2944a12034a4f7289a9163caa2665ee356a770073855e6b70dd,
+shuffled_real,19,ENFS_Uni0,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ENFS_Uni0 native layout,
+shuffled_real,19,ENFS_Uni0,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,19,ENFS_Uni0,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,19,ENFS_Uni0,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,19,ENFS_Uni0,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,19,ENFS_Uni0,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,19,ENFS_Uni0,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 10 rules,
+shuffled_real,19,ENFS_Uni0,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,19,ePL,120,rule_structure,AVAILABLE,118 snapshot-local rule IDs,
+shuffled_real,19,ePL,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,19,ePL,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,19,ePL,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,19,ePL,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,19,ePL,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,19,ePL,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,19,ePL,120,raw_activations,VERIFIED_ON_PROBES,5310 native firing comparisons,
+shuffled_real,19,ePL,120,normalized_weights,VERIFIED_ON_PROBES,5310 native aggregation weight comparisons,
+shuffled_real,19,ePL,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 bd1c5c8a9cc6fb1d8311bb2ea5b74fa58a2cc3df1386d3cb9f104d246cc061f3,
+shuffled_real,19,ePL,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL native layout,
+shuffled_real,19,ePL,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,19,ePL,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,19,ePL,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,19,ePL,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,19,ePL,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,19,ePL,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 118 rules,
+shuffled_real,19,ePL,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,19,ePL_plus,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,19,ePL_plus,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,19,ePL_plus,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,19,ePL_plus,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,19,ePL_plus,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,19,ePL_plus,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,19,ePL_plus,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,19,ePL_plus,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,19,ePL_plus,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,19,ePL_plus,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 bd1c5c8a9cc6fb1d8311bb2ea5b74fa58a2cc3df1386d3cb9f104d246cc061f3,
+shuffled_real,19,ePL_plus,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL_plus native layout,
+shuffled_real,19,ePL_plus,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,19,ePL_plus,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,19,ePL_plus,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,19,ePL_plus,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,19,ePL_plus,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,19,ePL_plus,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,19,ePL_plus,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,19,eMG,120,rule_structure,AVAILABLE,7 snapshot-local rule IDs,
+shuffled_real,19,eMG,120,antecedent_parameters,AVAILABLE,projected_gaussian,
+shuffled_real,19,eMG,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,19,eMG,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,19,eMG,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,19,eMG,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,19,eMG,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,19,eMG,120,raw_activations,VERIFIED_ON_PROBES,315 native firing comparisons,
+shuffled_real,19,eMG,120,normalized_weights,VERIFIED_ON_PROBES,315 native aggregation weight comparisons,
+shuffled_real,19,eMG,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 bd1c5c8a9cc6fb1d8311bb2ea5b74fa58a2cc3df1386d3cb9f104d246cc061f3,
+shuffled_real,19,eMG,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eMG native layout,
+shuffled_real,19,eMG,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,19,eMG,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,19,eMG,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,19,eMG,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,19,eMG,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,19,eMG,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 7 rules,
+shuffled_real,19,eMG,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,19,exTS,120,rule_structure,AVAILABLE,2 snapshot-local rule IDs,
+shuffled_real,19,exTS,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,19,exTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,19,exTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,19,exTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,19,exTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,19,exTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,19,exTS,120,raw_activations,VERIFIED_ON_PROBES,90 native firing comparisons,
+shuffled_real,19,exTS,120,normalized_weights,VERIFIED_ON_PROBES,90 native aggregation weight comparisons,
+shuffled_real,19,exTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 bd1c5c8a9cc6fb1d8311bb2ea5b74fa58a2cc3df1386d3cb9f104d246cc061f3,
+shuffled_real,19,exTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected exTS native layout,
+shuffled_real,19,exTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,19,exTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,19,exTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,19,exTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,19,exTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,19,exTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 2 rules,
+shuffled_real,19,exTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,19,eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,19,eTS,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,19,eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,19,eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,19,eTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,19,eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,19,eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,19,eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,19,eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,19,eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 bd1c5c8a9cc6fb1d8311bb2ea5b74fa58a2cc3df1386d3cb9f104d246cc061f3,
+shuffled_real,19,eTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eTS native layout,
+shuffled_real,19,eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,19,eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,19,eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,19,eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,19,eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,19,eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,19,eTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,19,Simpl_eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,19,Simpl_eTS,120,antecedent_parameters,AVAILABLE,cauchy,
+shuffled_real,19,Simpl_eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,19,Simpl_eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,19,Simpl_eTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,19,Simpl_eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,19,Simpl_eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,19,Simpl_eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,19,Simpl_eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,19,Simpl_eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 bd1c5c8a9cc6fb1d8311bb2ea5b74fa58a2cc3df1386d3cb9f104d246cc061f3,
+shuffled_real,19,Simpl_eTS,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+shuffled_real,19,Simpl_eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,19,Simpl_eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,19,Simpl_eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,19,Simpl_eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,19,Simpl_eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,19,Simpl_eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,19,Simpl_eTS,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Product Cauchy antecedents,Specify a finite Cauchy activation contour and validate a shared volume convention.
+shuffled_real,19,ePL_KRLS_DISCO,120,rule_structure,AVAILABLE,118 snapshot-local rule IDs,
+shuffled_real,19,ePL_KRLS_DISCO,120,antecedent_parameters,MISSING_EVIDENCE,Some rules lack encoded antecedents,"Expose each actual membership family, parameters and feature index."
+shuffled_real,19,ePL_KRLS_DISCO,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,19,ePL_KRLS_DISCO,120,native_antecedent_geometry,UNSUPPORTED_REPRESENTATION,auxiliary,Expose native routing region geometry or a separately labeled surrogate.
+shuffled_real,19,ePL_KRLS_DISCO,120,consequent_representation,UNSUPPORTED_REPRESENTATION,The prediction bridge evaluated the local KRLS function,"Extend the audit schema to expose the dictionary, kernel, coefficients and routing."
+shuffled_real,19,ePL_KRLS_DISCO,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,19,ePL_KRLS_DISCO,120,feature_weight_semantics,MISSING_EVIDENCE,Weight semantics not available,"Expose actual weights, operator and learned vs fixed provenance."
+shuffled_real,19,ePL_KRLS_DISCO,120,raw_activations,NOT_APPLICABLE,Winner routing by distance and correlation,
+shuffled_real,19,ePL_KRLS_DISCO,120,normalized_weights,NOT_APPLICABLE,Winner routing by distance and correlation,
+shuffled_real,19,ePL_KRLS_DISCO,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 bd1c5c8a9cc6fb1d8311bb2ea5b74fa58a2cc3df1386d3cb9f104d246cc061f3,
+shuffled_real,19,ePL_KRLS_DISCO,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+shuffled_real,19,ePL_KRLS_DISCO,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,19,ePL_KRLS_DISCO,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,19,ePL_KRLS_DISCO,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,19,ePL_KRLS_DISCO,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,19,ePL_KRLS_DISCO,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,19,ePL_KRLS_DISCO,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 118 rules,
+shuffled_real,19,ePL_KRLS_DISCO,120,native_routing_compatibility,VERIFIED_ON_PROBES,5310 native distance/correlation compatibility comparisons,
+shuffled_real,19,ePL_KRLS_DISCO,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Distance/correlation winner regions with KRLS consequents,Define the actual routed regions on a common domain and validate their volume calculation.
+clustered_stream,42,ENFS_Uni0,120,rule_structure,AVAILABLE,3 snapshot-local rule IDs,
+clustered_stream,42,ENFS_Uni0,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,42,ENFS_Uni0,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,42,ENFS_Uni0,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,42,ENFS_Uni0,120,consequent_representation,AVAILABLE,raw_scores,
+clustered_stream,42,ENFS_Uni0,120,class_confidence,MISSING_EVIDENCE,Raw network scores do not establish class confidence,Provide real confidence or explicit class-label semantics; do not relabel raw scores.
+clustered_stream,42,ENFS_Uni0,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: stored_random_weights,
+clustered_stream,42,ENFS_Uni0,120,raw_activations,VERIFIED_ON_PROBES,135 native firing comparisons,
+clustered_stream,42,ENFS_Uni0,120,normalized_weights,VERIFIED_ON_PROBES,135 native aggregation weight comparisons,
+clustered_stream,42,ENFS_Uni0,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 e9b2381cc3bf56de428c7a6f495507050572bbbe9e4ede994468802ae1273446,
+clustered_stream,42,ENFS_Uni0,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ENFS_Uni0 native layout,
+clustered_stream,42,ENFS_Uni0,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,42,ENFS_Uni0,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,42,ENFS_Uni0,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,42,ENFS_Uni0,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,42,ENFS_Uni0,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,42,ENFS_Uni0,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 3 rules,
+clustered_stream,42,ENFS_Uni0,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,42,ePL,120,rule_structure,AVAILABLE,17 snapshot-local rule IDs,
+clustered_stream,42,ePL,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,42,ePL,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,42,ePL,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,42,ePL,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,42,ePL,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,42,ePL,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,42,ePL,120,raw_activations,VERIFIED_ON_PROBES,765 native firing comparisons,
+clustered_stream,42,ePL,120,normalized_weights,VERIFIED_ON_PROBES,765 native aggregation weight comparisons,
+clustered_stream,42,ePL,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 4deec64c3a28a57972d92bdb6b233caca89428135c23eb1f57506457a1bc1df9,
+clustered_stream,42,ePL,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL native layout,
+clustered_stream,42,ePL,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,42,ePL,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,42,ePL,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,42,ePL,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,42,ePL,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,42,ePL,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 17 rules,
+clustered_stream,42,ePL,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,42,ePL_plus,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,42,ePL_plus,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,42,ePL_plus,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,42,ePL_plus,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,42,ePL_plus,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,42,ePL_plus,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,42,ePL_plus,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,42,ePL_plus,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,42,ePL_plus,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,42,ePL_plus,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 4deec64c3a28a57972d92bdb6b233caca89428135c23eb1f57506457a1bc1df9,
+clustered_stream,42,ePL_plus,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL_plus native layout,
+clustered_stream,42,ePL_plus,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,42,ePL_plus,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,42,ePL_plus,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,42,ePL_plus,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,42,ePL_plus,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,42,ePL_plus,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,42,ePL_plus,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,42,eMG,120,rule_structure,AVAILABLE,3 snapshot-local rule IDs,
+clustered_stream,42,eMG,120,antecedent_parameters,AVAILABLE,projected_gaussian,
+clustered_stream,42,eMG,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,42,eMG,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,42,eMG,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,42,eMG,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,42,eMG,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,42,eMG,120,raw_activations,VERIFIED_ON_PROBES,135 native firing comparisons,
+clustered_stream,42,eMG,120,normalized_weights,VERIFIED_ON_PROBES,135 native aggregation weight comparisons,
+clustered_stream,42,eMG,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 4deec64c3a28a57972d92bdb6b233caca89428135c23eb1f57506457a1bc1df9,
+clustered_stream,42,eMG,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eMG native layout,
+clustered_stream,42,eMG,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,42,eMG,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,42,eMG,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,42,eMG,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,42,eMG,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,42,eMG,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 3 rules,
+clustered_stream,42,eMG,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,42,exTS,120,rule_structure,AVAILABLE,4 snapshot-local rule IDs,
+clustered_stream,42,exTS,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,42,exTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,42,exTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,42,exTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,42,exTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,42,exTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,42,exTS,120,raw_activations,VERIFIED_ON_PROBES,180 native firing comparisons,
+clustered_stream,42,exTS,120,normalized_weights,VERIFIED_ON_PROBES,180 native aggregation weight comparisons,
+clustered_stream,42,exTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 4deec64c3a28a57972d92bdb6b233caca89428135c23eb1f57506457a1bc1df9,
+clustered_stream,42,exTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected exTS native layout,
+clustered_stream,42,exTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,42,exTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,42,exTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,42,exTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,42,exTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,42,exTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 4 rules,
+clustered_stream,42,exTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,42,eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,42,eTS,120,antecedent_parameters,AVAILABLE,gaussian,
+clustered_stream,42,eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,42,eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,42,eTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,42,eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,42,eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,42,eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,42,eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,42,eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 4deec64c3a28a57972d92bdb6b233caca89428135c23eb1f57506457a1bc1df9,
+clustered_stream,42,eTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eTS native layout,
+clustered_stream,42,eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,42,eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,42,eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,42,eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,42,eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,42,eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,42,eTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+clustered_stream,42,Simpl_eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+clustered_stream,42,Simpl_eTS,120,antecedent_parameters,AVAILABLE,cauchy,
+clustered_stream,42,Simpl_eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,42,Simpl_eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+clustered_stream,42,Simpl_eTS,120,consequent_representation,AVAILABLE,affine,
+clustered_stream,42,Simpl_eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,42,Simpl_eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+clustered_stream,42,Simpl_eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+clustered_stream,42,Simpl_eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+clustered_stream,42,Simpl_eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 4deec64c3a28a57972d92bdb6b233caca89428135c23eb1f57506457a1bc1df9,
+clustered_stream,42,Simpl_eTS,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+clustered_stream,42,Simpl_eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,42,Simpl_eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,42,Simpl_eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,42,Simpl_eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,42,Simpl_eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,42,Simpl_eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+clustered_stream,42,Simpl_eTS,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Product Cauchy antecedents,Specify a finite Cauchy activation contour and validate a shared volume convention.
+clustered_stream,42,ePL_KRLS_DISCO,120,rule_structure,AVAILABLE,65 snapshot-local rule IDs,
+clustered_stream,42,ePL_KRLS_DISCO,120,antecedent_parameters,MISSING_EVIDENCE,Some rules lack encoded antecedents,"Expose each actual membership family, parameters and feature index."
+clustered_stream,42,ePL_KRLS_DISCO,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+clustered_stream,42,ePL_KRLS_DISCO,120,native_antecedent_geometry,UNSUPPORTED_REPRESENTATION,auxiliary,Expose native routing region geometry or a separately labeled surrogate.
+clustered_stream,42,ePL_KRLS_DISCO,120,consequent_representation,UNSUPPORTED_REPRESENTATION,The prediction bridge evaluated the local KRLS function,"Extend the audit schema to expose the dictionary, kernel, coefficients and routing."
+clustered_stream,42,ePL_KRLS_DISCO,120,class_confidence,NOT_APPLICABLE,Regression,
+clustered_stream,42,ePL_KRLS_DISCO,120,feature_weight_semantics,MISSING_EVIDENCE,Weight semantics not available,"Expose actual weights, operator and learned vs fixed provenance."
+clustered_stream,42,ePL_KRLS_DISCO,120,raw_activations,NOT_APPLICABLE,Winner routing by distance and correlation,
+clustered_stream,42,ePL_KRLS_DISCO,120,normalized_weights,NOT_APPLICABLE,Winner routing by distance and correlation,
+clustered_stream,42,ePL_KRLS_DISCO,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 4deec64c3a28a57972d92bdb6b233caca89428135c23eb1f57506457a1bc1df9,
+clustered_stream,42,ePL_KRLS_DISCO,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+clustered_stream,42,ePL_KRLS_DISCO,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+clustered_stream,42,ePL_KRLS_DISCO,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+clustered_stream,42,ePL_KRLS_DISCO,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+clustered_stream,42,ePL_KRLS_DISCO,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+clustered_stream,42,ePL_KRLS_DISCO,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+clustered_stream,42,ePL_KRLS_DISCO,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 65 rules,
+clustered_stream,42,ePL_KRLS_DISCO,120,native_routing_compatibility,VERIFIED_ON_PROBES,2925 native distance/correlation compatibility comparisons,
+clustered_stream,42,ePL_KRLS_DISCO,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Distance/correlation winner regions with KRLS consequents,Define the actual routed regions on a common domain and validate their volume calculation.
+shuffled_real,42,ENFS_Uni0,120,rule_structure,AVAILABLE,10 snapshot-local rule IDs,
+shuffled_real,42,ENFS_Uni0,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,42,ENFS_Uni0,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,42,ENFS_Uni0,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,42,ENFS_Uni0,120,consequent_representation,AVAILABLE,raw_scores,
+shuffled_real,42,ENFS_Uni0,120,class_confidence,MISSING_EVIDENCE,Raw network scores do not establish class confidence,Provide real confidence or explicit class-label semantics; do not relabel raw scores.
+shuffled_real,42,ENFS_Uni0,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: stored_random_weights,
+shuffled_real,42,ENFS_Uni0,120,raw_activations,VERIFIED_ON_PROBES,450 native firing comparisons,
+shuffled_real,42,ENFS_Uni0,120,normalized_weights,VERIFIED_ON_PROBES,450 native aggregation weight comparisons,
+shuffled_real,42,ENFS_Uni0,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 52408a7246d39219fc835320049c40336af601a536c9303e40494367ed072522,
+shuffled_real,42,ENFS_Uni0,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ENFS_Uni0 native layout,
+shuffled_real,42,ENFS_Uni0,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,42,ENFS_Uni0,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,42,ENFS_Uni0,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,42,ENFS_Uni0,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,42,ENFS_Uni0,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,42,ENFS_Uni0,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 10 rules,
+shuffled_real,42,ENFS_Uni0,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,42,ePL,120,rule_structure,AVAILABLE,115 snapshot-local rule IDs,
+shuffled_real,42,ePL,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,42,ePL,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,42,ePL,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,42,ePL,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,42,ePL,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,42,ePL,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,42,ePL,120,raw_activations,VERIFIED_ON_PROBES,5175 native firing comparisons,
+shuffled_real,42,ePL,120,normalized_weights,VERIFIED_ON_PROBES,5175 native aggregation weight comparisons,
+shuffled_real,42,ePL,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 2c45a5cb55ad1569bc67081a2c713fef9214d3b94ad2fb50105175fc20fd865e,
+shuffled_real,42,ePL,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL native layout,
+shuffled_real,42,ePL,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,42,ePL,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,42,ePL,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,42,ePL,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,42,ePL,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,42,ePL,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 115 rules,
+shuffled_real,42,ePL,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,42,ePL_plus,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,42,ePL_plus,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,42,ePL_plus,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,42,ePL_plus,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,42,ePL_plus,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,42,ePL_plus,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,42,ePL_plus,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,42,ePL_plus,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,42,ePL_plus,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,42,ePL_plus,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 2c45a5cb55ad1569bc67081a2c713fef9214d3b94ad2fb50105175fc20fd865e,
+shuffled_real,42,ePL_plus,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected ePL_plus native layout,
+shuffled_real,42,ePL_plus,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,42,ePL_plus,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,42,ePL_plus,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,42,ePL_plus,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,42,ePL_plus,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,42,ePL_plus,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,42,ePL_plus,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,42,eMG,120,rule_structure,AVAILABLE,8 snapshot-local rule IDs,
+shuffled_real,42,eMG,120,antecedent_parameters,AVAILABLE,projected_gaussian,
+shuffled_real,42,eMG,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,42,eMG,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,42,eMG,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,42,eMG,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,42,eMG,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,42,eMG,120,raw_activations,VERIFIED_ON_PROBES,360 native firing comparisons,
+shuffled_real,42,eMG,120,normalized_weights,VERIFIED_ON_PROBES,360 native aggregation weight comparisons,
+shuffled_real,42,eMG,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 2c45a5cb55ad1569bc67081a2c713fef9214d3b94ad2fb50105175fc20fd865e,
+shuffled_real,42,eMG,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eMG native layout,
+shuffled_real,42,eMG,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,42,eMG,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,42,eMG,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,42,eMG,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,42,eMG,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,42,eMG,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 8 rules,
+shuffled_real,42,eMG,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,42,exTS,120,rule_structure,AVAILABLE,3 snapshot-local rule IDs,
+shuffled_real,42,exTS,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,42,exTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,42,exTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,42,exTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,42,exTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,42,exTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,42,exTS,120,raw_activations,VERIFIED_ON_PROBES,135 native firing comparisons,
+shuffled_real,42,exTS,120,normalized_weights,VERIFIED_ON_PROBES,135 native aggregation weight comparisons,
+shuffled_real,42,exTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 2c45a5cb55ad1569bc67081a2c713fef9214d3b94ad2fb50105175fc20fd865e,
+shuffled_real,42,exTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected exTS native layout,
+shuffled_real,42,exTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,42,exTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,42,exTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,42,exTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,42,exTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,42,exTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 3 rules,
+shuffled_real,42,exTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,42,eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,42,eTS,120,antecedent_parameters,AVAILABLE,gaussian,
+shuffled_real,42,eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,42,eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,42,eTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,42,eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,42,eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,42,eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,42,eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,42,eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 2c45a5cb55ad1569bc67081a2c713fef9214d3b94ad2fb50105175fc20fd865e,
+shuffled_real,42,eTS,120,leite_inventory,AVAILABLE,Alves 0.1.5 inspected eTS native layout,
+shuffled_real,42,eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,42,eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,42,eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,42,eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,42,eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,42,eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,42,eTS,120,leite_geometry,AVAILABLE,Leite IV-B: untruncated 2-sigma ellipsoidal geometry in common normalized coordinates; not a native activation certificate,
+shuffled_real,42,Simpl_eTS,120,rule_structure,AVAILABLE,1 snapshot-local rule IDs,
+shuffled_real,42,Simpl_eTS,120,antecedent_parameters,AVAILABLE,cauchy,
+shuffled_real,42,Simpl_eTS,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,42,Simpl_eTS,120,native_antecedent_geometry,AVAILABLE,Antecedent geometry declared; not necessarily joint activation region,
+shuffled_real,42,Simpl_eTS,120,consequent_representation,AVAILABLE,affine,
+shuffled_real,42,Simpl_eTS,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,42,Simpl_eTS,120,feature_weight_semantics,AVAILABLE,IEFS exported impacts: unweighted_antecedents,
+shuffled_real,42,Simpl_eTS,120,raw_activations,VERIFIED_ON_PROBES,45 native firing comparisons,
+shuffled_real,42,Simpl_eTS,120,normalized_weights,VERIFIED_ON_PROBES,45 native aggregation weight comparisons,
+shuffled_real,42,Simpl_eTS,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 2c45a5cb55ad1569bc67081a2c713fef9214d3b94ad2fb50105175fc20fd865e,
+shuffled_real,42,Simpl_eTS,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+shuffled_real,42,Simpl_eTS,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,42,Simpl_eTS,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,42,Simpl_eTS,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,42,Simpl_eTS,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,42,Simpl_eTS,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,42,Simpl_eTS,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 1 rules,
+shuffled_real,42,Simpl_eTS,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Product Cauchy antecedents,Specify a finite Cauchy activation contour and validate a shared volume convention.
+shuffled_real,42,ePL_KRLS_DISCO,120,rule_structure,AVAILABLE,118 snapshot-local rule IDs,
+shuffled_real,42,ePL_KRLS_DISCO,120,antecedent_parameters,MISSING_EVIDENCE,Some rules lack encoded antecedents,"Expose each actual membership family, parameters and feature index."
+shuffled_real,42,ePL_KRLS_DISCO,120,shared_membership_identity,MISSING_EVIDENCE,No shared linguistic set IDs; numeric equality is not identity,"Provide IDs, sharing relations and label semantics."
+shuffled_real,42,ePL_KRLS_DISCO,120,native_antecedent_geometry,UNSUPPORTED_REPRESENTATION,auxiliary,Expose native routing region geometry or a separately labeled surrogate.
+shuffled_real,42,ePL_KRLS_DISCO,120,consequent_representation,UNSUPPORTED_REPRESENTATION,The prediction bridge evaluated the local KRLS function,"Extend the audit schema to expose the dictionary, kernel, coefficients and routing."
+shuffled_real,42,ePL_KRLS_DISCO,120,class_confidence,NOT_APPLICABLE,Regression,
+shuffled_real,42,ePL_KRLS_DISCO,120,feature_weight_semantics,MISSING_EVIDENCE,Weight semantics not available,"Expose actual weights, operator and learned vs fixed provenance."
+shuffled_real,42,ePL_KRLS_DISCO,120,raw_activations,NOT_APPLICABLE,Winner routing by distance and correlation,
+shuffled_real,42,ePL_KRLS_DISCO,120,normalized_weights,NOT_APPLICABLE,Winner routing by distance and correlation,
+shuffled_real,42,ePL_KRLS_DISCO,120,prediction_fidelity,VERIFIED_ON_PROBES,45 paired predictions on fixed probes SHA256 2c45a5cb55ad1569bc67081a2c713fef9214d3b94ad2fb50105175fc20fd865e,
+shuffled_real,42,ePL_KRLS_DISCO,120,leite_inventory,MISSING_EVIDENCE,Comparable volumes or local parameter inventory unavailable,Expose local/shared numeric groups and a justified common volume convention.
+shuffled_real,42,ePL_KRLS_DISCO,120,persistent_ids,MISSING_EVIDENCE,Snapshot/object identity is not stable lineage,"Expose persistent rule IDs, births, removals and merge/split lineage."
+shuffled_real,42,ePL_KRLS_DISCO,120,temporal_history,MISSING_EVIDENCE,No persistent chronological history,"Record immutable snapshots, step IDs and event lineage."
+shuffled_real,42,ePL_KRLS_DISCO,120,paired_performance,MISSING_EVIDENCE,No matched accuracy comparator,"For thesis Eq.5.1 use same samples, metric, step and tolerance; regression needs separate adaptation."
+shuffled_real,42,ePL_KRLS_DISCO,120,architectural_evidence,MISSING_EVIDENCE,No mechanism evidence supplied,Document and test explicit mechanisms rather than infer them from scores.
+shuffled_real,42,ePL_KRLS_DISCO,120,external_knowledge_validation,MISSING_EVIDENCE,No independent external validation,Collect expert/document/prior-knowledge evidence; simulation is not human validation.
+shuffled_real,42,ePL_KRLS_DISCO,120,local_parameter_inventory,AVAILABLE,Named stored numeric groups for 118 rules,
+shuffled_real,42,ePL_KRLS_DISCO,120,native_routing_compatibility,VERIFIED_ON_PROBES,5310 native distance/correlation compatibility comparisons,
+shuffled_real,42,ePL_KRLS_DISCO,120,leite_geometry,UNSUPPORTED_REPRESENTATION,Distance/correlation winner regions with KRLS consequents,Define the actual routed regions on a common domain and validate their volume calculation.

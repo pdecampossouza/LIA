@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIA · Lughofer Interpretability Audit</title>
+<style>
+:root{color-scheme:light;--green:#204b3a;--forest:#16392c;--ink:#1f2925;--faint:#52625b;--line:#d7e1d8;--light:#eff4ed;--paper:#fbfcf8;--accent:#dce7ba}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.13;color:var(--forest)}p{max-width:49rem} p+p{margin-top:.7rem}
+a{color:var(--green);text-underline-offset:.2em}a:focus-visible,button:focus-visible,.table-wrap:focus-visible{outline:2px solid #297756;outline-offset:3px}
+.wrap{width:min(1160px,100% - 3rem);margin-inline:auto}
+.bar{background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.nav a{text-decoration:none}.wordmark{font-weight:770;font-size:1.3rem;letter-spacing:-.03em}.nav-links{display:flex;gap:1.4rem;flex-wrap:wrap;font-size:.92rem}
+header{background:linear-gradient(125deg,#edf3e6,#f6f7ed 62%,#f9faf3);border-bottom:1px solid var(--line)}
+.hero{padding:clamp(2rem,5vw,4.5rem) 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1.24fr;gap:clamp(1.7rem,4vw,4.1rem);align-items:center}
+.subline{font-size:.92rem;font-weight:650;color:var(--green);margin-bottom:1rem}
+h1{font:500 clamp(2.6rem,5.2vw,4.5rem)/1.01 Georgia,serif;letter-spacing:-.057em;max-width:9.6em}
+.intro{margin-top:1.15rem;max-width:34rem;color:var(--faint);font-size:clamp(1rem,1.7vw,1.12rem)}
+.actions{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:1.35rem}
+.primary{display:inline-block;border-radius:6px;padding:.62rem .96rem;background:var(--green);color:white;text-decoration:none;font-weight:650}
+.plot{margin:0;background:white;box-shadow:0 .7rem 2rem #14342312;border:1px solid var(--line);border-radius:11px;padding:.65rem}
+.plot img{display:block;width:100%;height:auto}.plot figcaption{font-size:.86rem;color:var(--faint);margin:.3rem .55rem .45rem}
+.numbers{display:grid;grid-template-columns:repeat(3,1fr);margin:clamp(1.7rem,3vw,2.7rem) 0 0;gap:1rem;border-top:1px solid #c9d7c8;padding-top:1.1rem}
+.numbers div{display:flex;gap:.55rem;align-items:baseline;flex-wrap:wrap}.numbers dt{font-size:clamp(1.35rem,2.5vw,2.15rem);font-weight:720;letter-spacing:-.04em;color:var(--green);font-variant-numeric:tabular-nums}.numbers dd{margin:0;color:var(--faint);font-size:.94rem}
+section{padding:clamp(2.35rem,4vw,3.8rem) 0;border-bottom:1px solid var(--line)}
+h2{font:500 clamp(1.9rem,3.5vw,2.75rem)/1.06 Georgia,serif;letter-spacing:-.036em;margin-bottom:.75rem}
+h3{font-size:1.12rem;margin-bottom:.4rem}section>p{color:var(--faint)}
+.controls,.downloads{display:flex;align-items:center;gap:.9rem 1.2rem;flex-wrap:wrap;margin:1.2rem 0}
+.dataset-switch{gap:.55rem}.dataset-switch button{border:1px solid #9db3a3;background:white;color:var(--forest);padding:.52rem .76rem;line-height:1.35}
+.dataset-switch button[aria-pressed="true"]{border-color:var(--green);background:var(--green);color:white}
+.table-wrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:7px;margin:1rem 0}
+table{width:100%;border-collapse:collapse;line-height:1.35;font-variant-numeric:tabular-nums;font-size:.96rem}
+th,td{text-align:right;white-space:nowrap;padding:.7rem .75rem;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}tbody th{font-weight:650}thead th{background:var(--light);color:var(--forest)}
+tbody tr:nth-child(even){background:#fafcf9}tbody tr:last-child>*{border-bottom:0}
+.callout{margin:1.55rem 0 0;padding:1.15rem 1.3rem;border-left:4px solid #55733e;background:var(--light)}
+.callout p{color:var(--faint)}.callout strong{color:var(--green)}
+.profiles{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.35rem 0}
+.profile{background:white;border:1px solid var(--line);border-radius:7px;padding:1rem}
+.profile p{font-size:.91rem;color:var(--faint)}
+.scope{font-size:.92rem;color:var(--faint);margin-top:.8rem}
+.code-box{display:flex;align-items:start;gap:1rem;background:#193b2e;border-radius:7px;color:#f5fbf4;margin-top:1rem;padding:1rem;max-width:49rem}
+pre{flex:1;min-width:0;overflow:auto;margin:0;font: .94rem/1.65 ui-monospace,Menlo,Consolas,monospace}
+button{font:inherit;color:#173628;background:var(--accent);border:0;border-radius:5px;padding:.32rem .6rem;cursor:pointer}
+footer{padding:1.45rem 0 2.4rem;font-size:.92rem;color:var(--faint)}
+footer p+p{margin-top:.38rem}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:1.6rem} .profiles{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.wrap{width:calc(100% - 2rem)}.nav-links{column-gap:.7rem}.numbers{gap:.65rem}.numbers div{display:grid;gap:0}.numbers dd{font-size:.78rem}.profiles{gap:.6rem}.profile{padding:.75rem}th,td{padding:.55rem .64rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body,header{background:white} .bar,.controls,.downloads,button{display:none}.table-wrap{overflow:visible}.plot,.callout{break-inside:avoid}a{color:inherit}}
+</style>
+</head>
+<body>
+<div class="bar"><nav class="wrap nav" aria-label="Project navigation">
+<a href="#top" class="wordmark" aria-label="LIA home">LIA</a>
+<div class="nav-links"><a href="#benchmark">Benchmark</a><a href="#criteria">Criteria</a><a href="#reproduce">Reproduce</a></div>
+</nav></div>
+<header id="top"><div class="wrap hero">
+<div class="hero-grid">
+<div><p class="subline">Lughofer Interpretability Audit · 0.1.0</p>
+<h1>Audit fuzzy models rule by rule.</h1>
+<p class="intro">Verify what the model computes, record which interpretability criteria can be evaluated, and report predictive performance alongside JJ.</p>
+<div class="actions"><a class="primary" href="#benchmark">Explore the benchmark</a><a href="#reproduce">Run it locally</a></div>
+</div>
+<figure class="plot">
+<img src="data:image/png;base64,$chart" alt="Prequential RMSE and relative JJ for the five comparable regressors in the synthetic stream and diabetes benchmark">
+<figcaption>Faint markers show individual seeds. Large markers show three-seed means.</figcaption>
+</figure></div>
+<dl class="numbers">
+<div><dt>$models</dt><dd>model architectures</dd></div>
+<div><dt>$runs</dt><dd>completed runs</dd></div>
+<div><dt>$predictions</dt><dd>native predictions checked</dd></div>
+</dl>
+</div></header>
+<main class="wrap">
+<section id="benchmark" aria-labelledby="bench-title">
+<h2 id="bench-title">Predictive performance and JJ</h2>
+<p>The relative score divides each Gaussian regressor's raw JJ by the largest JJ in its five-model cohort. The tables average values across three seeds. Pareto counts the seeds in which a model was on the frontier for prequential RMSE and JJ.</p>
+<div class="controls dataset-switch" role="group" aria-label="Evaluation datasets">
+<button type="button" aria-controls="synthetic" aria-pressed="true">Synthetic regression</button>
+<button type="button" aria-controls="diabetes" aria-pressed="false">Diabetes regression</button>
+<button type="button" aria-controls="classification" aria-pressed="false">ENFS_Uni0 classification</button>
+</div>
+<div id="synthetic" data-evaluation>$synthetic</div>
+<div id="diabetes" data-evaluation hidden>$diabetes</div>
+<div id="classification" data-evaluation hidden>$classification</div>
+<div class="downloads"><a download="lia_experiment.csv" href="data:text/csv;base64,$evidence_csv">Download the 48 runs (CSV)</a></div>
+<div class="callout"><h3>eTS and the significant-firing threshold</h3>
+<p>In the synthetic seed-42 run, eTS had <strong>relative JJ of $jj</strong> and covered every reference point at positive firing. Its weakest reference point had a maximum firing of <code>$minimum</code>, below the adopted threshold of <strong>0.135</strong>.</p></div>
+</section>
+<section id="criteria" aria-labelledby="criterion-title">
+<h2 id="criterion-title">Interpretability evidence</h2>
+<p>The registry contains $criteria_count criterion records. A report preserves measured values, threshold decisions, unsupported representations and evidence still needed from the model.</p>
+<div class="profiles">
+<div class="profile"><h3>Gacto et al.</h3><p>Complexity and semantics of rule bases and partitions.</p></div>
+<div class="profile"><h3>Lughofer</h3><p>Distinguishability, coverage, completeness and relevance in evolving systems.</p></div>
+<div class="profile"><h3>de Campos Souza</h3><p>Eleven thesis criteria, including rule extraction and external validation.</p></div>
+<div class="profile"><h3>Leite et al.</h3><p>Balance of granule volumes and counts of rules, features and local parameters.</p></div>
+</div>
+<h3>Selected outcomes on the 48 final captures</h3>
+$criteria
+<div class="downloads"><a download="lia_criterion_status.csv" href="data:text/csv;base64,$criteria_csv">Download all criterion outcomes (CSV)</a></div>
+<p class="scope">Simpl_eTS needs a declared Cauchy volume convention. ePL-KRLS-DISCO needs effective routing-region volumes and a kernel consequent representation for criterion-level analysis.</p>
+</section>
+<section id="reproduce" aria-labelledby="reproduce-title">
+<h2 id="reproduce-title">Reproduce the experiment</h2>
+<p>Run these commands in Python 3.12. The experiment exports the scalar results and the evidence captured from each model.</p>
+<div class="code-box"><pre id="commands">python -m pip install "lughofer-interpretability-audit[benchmark]==0.1.0"
+lia-kaike-benchmark --full --out benchmark_run</pre><button type="button" id="copy">Copy</button></div>
+<p class="scope">The run uses eight installed models, seeds 7, 19 and 42, and two sources per task. The real datasets use two features and a shuffled order. The regressors run with the explicit IEFS compatibility repair.</p>
+</section>
+</main>
+<footer class="wrap">
+<p>LIA 0.1.0 · GPL-3.0-only · Paulo Vitor de Campos Souza</p>
+<p><a href="https://github.com/pdecampossouza/LIA">Source code</a> · <a href="https://pypi.org/project/lughofer-interpretability-audit/">PyPI package</a> · <a href="https://github.com/pdecampossouza/LIA/tree/v0.1.0/benchmark">Benchmark protocol</a></p>
+<p><a href="https://doi.org/10.1016/j.ins.2011.02.021">Gacto et al. (2011)</a> · <a href="https://doi.org/10.1016/j.ins.2013.07.002">Lughofer (2013)</a> · <a href="https://doi.org/10.1109/FUZZ-IEEE60900.2024.10611937">Leite et al. (2024)</a> · <a href="https://pypi.org/project/evolvingfuzzysystems/0.1.5/">Kaike Alves' implementation</a></p>
+</footer>
+<script>
+const datasetButtons = document.querySelectorAll('.dataset-switch button');
+for (const selected of datasetButtons) {
+  selected.addEventListener('click', () => {
+    for (const button of datasetButtons) {
+      const active = button === selected;
+      button.setAttribute('aria-pressed', String(active));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
+    }
+  });
+}
+const copy = document.getElementById('copy');
+copy.addEventListener('click', async () => {
+  const commands = document.getElementById('commands');
+  try {
+    await navigator.clipboard.writeText(commands.textContent);
+    copy.textContent = 'Copied';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(commands);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    copy.textContent = 'Text selected';
+  }
+});
+</script>
+<noscript><style>[data-evaluation][hidden]{display:block}.controls, #copy{display:none}</style></noscript>
+</body>
+</html>
